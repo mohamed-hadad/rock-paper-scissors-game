@@ -1,0 +1,11 @@
+# Ignore Visual Studio temporary hidden folder
+.vs/
+
+# Ignore user-specific project configurations
+*.vcxproj.user
+
+# Ignore build output directories (if they get created later)
+Debug/
+Release/
+x64/
+x86/
